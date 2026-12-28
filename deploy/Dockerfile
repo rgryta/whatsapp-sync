@@ -5,7 +5,7 @@
 # runtime stage carries nothing but the two binaries.
 
 # The latest stable Rust, matching the manifest's rust-version. Bump both together.
-FROM rust:1.100-slim-trixie@sha256:6f14b2b4b278ec0d50aa1d69541c304ce0f95e0f6268487aa9924af1c2e9aebe AS rust
+FROM rust:1.100-slim-trixie@sha256:ad7ede69a91f2774ba938f9beeb7971568f056854f269b7be7b27cfb4d72062e AS rust
 WORKDIR /build
 RUN rustup target add x86_64-unknown-linux-musl \
     && apt-get update -qq \
